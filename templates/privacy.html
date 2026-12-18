@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+<section class="legal-hero">
+    <div class="legal-hero-inner">
+        <div class="hero-badge">Legal</div>
+        <h1 class="legal-title">Privacy <em>Policy</em></h1>
+        <p class="legal-meta">Last updated: 19 December 2026</p>
+    </div>
+</section>
+
+<section class="legal-body">
+    <div class="legal-inner">
+        <aside class="legal-toc" aria-label="On this page">
+            <a href="#collect">What we collect</a>
+            <a href="#use">How we use it</a>
+            <a href="#share">Sharing</a>
+            <a href="#retention">Retention &amp; deletion</a>
+            <a href="#rights">Your rights</a>
+            <a href="#cookies">Cookies</a>
+            <a href="#changes">Changes</a>
+        </aside>
+
+        <article class="legal-content">
+            <p class="legal-lead">
+                Spendly is built to help you track your own spending. We collect only what we need
+                to run that service, and we do not sell your information.
+            </p>
+
+            <h2 id="collect">What we collect</h2>
+            <ul>
+                <li><strong>Account details</strong> — your name, email address and a password. Passwords are stored only as a salted hash, never as plain text.</li>
+                <li><strong>Expense data</strong> — the amounts, categories, dates and descriptions you choose to log.</li>
+                <li><strong>Basic technical data</strong> — standard server logs such as IP address and browser type, used to keep the service running and secure.</li>
+            </ul>
+
+            <h2 id="use">How we use it</h2>
+            <ul>
+                <li>To provide your dashboard, summaries and filters.</li>
+                <li>To sign you in and protect your account.</li>
+                <li>To fix bugs and improve the service.</li>
+            </ul>
+
+            <h2 id="share">Sharing</h2>
+            <p>We do not sell or rent your personal data. We share it only with service providers needed to operate Spendly, or when the law requires it.</p>
+
+            <h2 id="retention">Retention &amp; deletion</h2>
+            <p>We keep your data while your account is active. You can ask us to delete your account and the expense data attached to it at any time.</p>
+
+            <h2 id="rights">Your rights</h2>
+            <p>You can access, correct, export or delete the personal data we hold about you. Contact us through the account owner or support channel listed on the site and we will respond promptly.</p>
+
+            <h2 id="cookies">Cookies</h2>
+            <p>Spendly uses only essential cookies, such as the one that keeps you signed in. We do not use advertising or cross-site tracking cookies.</p>
+
+            <h2 id="changes">Changes to this policy</h2>
+            <p>If we change this policy, we will update the date above and, for significant changes, tell you in the app.</p>
+
+            <div class="legal-callout">
+                Looking for how we protect your data? Read our <a href="{{ url_for('security') }}">Security</a> page.
+            </div>
+        </article>
+    </div>
+</section>
+{% endblock %}

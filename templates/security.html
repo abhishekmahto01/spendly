@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Security — Spendly{% endblock %}
+
+{% block content %}
+<section class="legal-hero">
+    <div class="legal-hero-inner">
+        <div class="hero-badge">Trust</div>
+        <h1 class="legal-title">Security at <em>Spendly</em></h1>
+        <p class="legal-meta">Your financial data deserves serious protection.</p>
+    </div>
+</section>
+
+<section class="security-grid-section">
+    <div class="security-grid">
+        <div class="feature-card">
+            <div class="feature-icon">◈</div>
+            <h3 class="feature-title">Protected passwords</h3>
+            <p class="feature-body">Passwords are stored only as salted hashes. Nobody at Spendly can read your password.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">◎</div>
+            <h3 class="feature-title">Browser hardening</h3>
+            <p class="feature-body">Every page is served with a strict Content Security Policy, clickjacking protection and MIME-sniffing protection.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">◷</div>
+            <h3 class="feature-title">Minimal data</h3>
+            <p class="feature-body">We collect only what is needed to run the service, and we never sell your data or show ads.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">₹</div>
+            <h3 class="feature-title">Your data, your control</h3>
+            <p class="feature-body">Your expenses belong to you. You can request deletion of your account and its data at any time.</p>
+        </div>
+    </div>
+</section>
+
+<section class="legal-body legal-body-tight">
+    <div class="legal-inner legal-inner-single">
+        <article class="legal-content">
+            <h2>Tips to keep your account safe</h2>
+            <ul>
+                <li>Use a long, unique password that you do not reuse on other sites.</li>
+                <li>Sign out when using a shared or public device.</li>
+                <li>Only sign in from the official Spendly address, and be wary of links in unexpected emails.</li>
+            </ul>
+
+            <h2>Report a vulnerability</h2>
+            <p>If you believe you have found a security issue, please report it privately to the site owner instead of disclosing it publicly, so we can fix it quickly.</p>
+
+            <div class="legal-callout">
+                See how we handle personal data in our <a href="{{ url_for('privacy') }}">Privacy Policy</a>.
+            </div>
+        </article>
+    </div>
+</section>
+{% endblock %}

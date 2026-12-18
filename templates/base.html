@@ -31,9 +31,45 @@
 
     <footer class="footer">
         <div class="footer-inner">
-            <span class="brand-icon">◈</span>
-            <span class="footer-name">Spendly</span>
-            <p class="footer-copy">Track every rupee. Own your finances.</p>
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="{{ url_for('landing') }}" class="footer-logo">
+                        <span class="brand-icon">◈</span>
+                        <span class="footer-name">Spendly</span>
+                    </a>
+                    <p class="footer-tagline">Track every rupee. Own your finances.</p>
+                </div>
+
+                <nav class="footer-col" aria-label="Product">
+                    <h4 class="footer-heading">Product</h4>
+                    <a href="{{ url_for('register') }}">Get started</a>
+                    <a href="{{ url_for('login') }}">Sign in</a>
+                </nav>
+
+                <nav class="footer-col" aria-label="Legal and security">
+                    <h4 class="footer-heading">Trust &amp; Legal</h4>
+                    <a href="{{ url_for('privacy') }}">Privacy Policy</a>
+                    <a href="{{ url_for('security') }}">Security</a>
+                </nav>
+
+                <div class="footer-col footer-security">
+                    <h4 class="footer-heading">Your data is protected</h4>
+                    <ul class="footer-badges">
+                        <li><span class="badge-dot"></span>Passwords never stored in plain text</li>
+                        <li><span class="badge-dot"></span>Strict browser security headers</li>
+                        <li><span class="badge-dot"></span>We never sell your data</li>
+                    </ul>
+                    <a href="{{ url_for('security') }}" class="footer-more">How we keep you safe →</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 Spendly. All rights reserved.</p>
+                <p class="footer-copy">
+                    <a href="{{ url_for('privacy') }}">Privacy</a> ·
+                    <a href="{{ url_for('security') }}">Security</a>
+                </p>
+            </div>
         </div>
     </footer>
 
